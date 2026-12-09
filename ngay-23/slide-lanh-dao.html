@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lộ trình trợ lý AI đặt vé xe khách</title>
+<style>
+  @page { size: 297mm 167mm; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1a2433; }
+  .slide { width: 297mm; height: 167mm; padding: 10mm 12mm; page-break-after: always; display: flex; flex-direction: column; gap: 4mm; }
+  .slide:last-child { page-break-after: auto; }
+  .tag { font-size: 9pt; color: #667085; letter-spacing: .5px; text-transform: uppercase; }
+  .kl { background: #1a3355; color: #fff; border-radius: 3mm; padding: 5mm 6mm; font-size: 16pt; line-height: 1.35; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; flex: 1; }
+  .box { border: 1px solid #d0d5dd; border-radius: 3mm; padding: 3.5mm 4.5mm; font-size: 11pt; line-height: 1.4; }
+  .box h3 { margin: 0 0 1.5mm; font-size: 10pt; color: #2e548a; text-transform: uppercase; letter-spacing: .4px; }
+  .box ul { margin: 0; padding-left: 4.5mm; }
+  h2 { margin: 0; font-size: 18pt; color: #1a3355; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.5pt; line-height: 1.35; }
+  th, td { border: 1px solid #d0d5dd; padding: 2mm 2.5mm; vertical-align: top; text-align: left; }
+  th { background: #eef2f7; color: #1a3355; }
+  td:first-child { font-weight: 600; width: 26mm; color: #2e548a; }
+  .foot { font-size: 8.5pt; color: #667085; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="tag">Lộ trình 12 tháng · Trợ lý AI trả lời tin nhắn đặt vé xe khách · Đoàn Công Hải</div>
+  <div class="kl">Đề nghị duyệt chạy thử trợ lý AI trả lời tin đặt vé với 1 nhà xe: mục tiêu AI tự xử lý ≥ 50% tin, 0 lỗi nghiêm trọng trên 500 tin thật; ngày 90 (14/03/2027) quyết định mở rộng, lùi mức hay dừng.</div>
+  <div class="grid">
+    <div class="box"><h3>2 · Ba việc chính</h3>
+      <ul>
+        <li><b>Bây giờ:</b> bộ đề 200 ca, hồ sơ tuân thủ, chạy Mức 0 rồi bật Mức 1 ngày 75.</li>
+        <li><b>Tiếp theo:</b> nối dữ liệu chỗ trống, lên Mức 2 (biên 74%), quyết định ngày 150.</li>
+        <li><b>Sau này:</b> AI tự giữ chỗ ngoài giờ, chỉ khi 0 lỗi trên 3.000 tin.</li>
+      </ul></div>
+    <div class="box"><h3>3 · Cần gì</h3>1 kỹ sư trong 3 tháng; 2 nhân viên duyệt tin; nhà xe thử đồng ý cho dùng tin nhắn đã ẩn danh; khoảng 20 giờ của người phụ trách pháp lý cho phân loại rủi ro; chấp nhận lỗ 160 đ mỗi hội thoại ở Mức 0 (ước lượng).</div>
+    <div class="box"><h3>4 · Rủi ro lớn nhất</h3>AI xác nhận đặt vé giả hoặc bịa giá trên tin thật dù đã đạt bộ đề. Kiểm sớm: đếm lỗi nghiêm trọng trên 500 tin thật ở Mức 0 trước ngày 60, cài ca sai đã biết để đo người duyệt; có 1 lỗi là lùi mức.</div>
+    <div class="box"><h3>5 · Khi nào xem lại</h3>Ngày 30: bộ đề đủ 200 ca. Ngày 60: xét cổng Mức 1. Ngày 90: đi tiếp, lùi mức hay đổi hướng. Có mô hình mới hoặc giá mô hình đổi: chạy lại bộ đề, tính lại biên trước khi đổi.</div>
+  </div>
+  <div class="foot">Ngày 0 = 14/12/2026. Số chi phí và biên là ước lượng (chưa có CS9); số chất lượng từ bài đánh giá ngày 21: v2 đạt 26/26 ca, 0 lỗi nghiêm trọng.</div>
+</section>
+
+<section class="slide">
+  <h2>Bảng ba tầng (rút gọn)</h2>
+  <table>
+    <tr><th></th><th>Bây giờ · 0–3 tháng · cam kết</th><th>Tiếp theo · 3–6 tháng · định hướng</th><th>Sau này · 6–12 tháng · khám phá</th></tr>
+    <tr><td>Việc chính</td><td>Bộ đề 200 ca, tuân thủ, nhật ký; trả lời tin đặt vé với 1 nhà xe</td><td>Nối dữ liệu chỗ trống của nhà xe</td><td>AI tự giữ chỗ cho khách nhắn ngoài giờ</td></tr>
+    <tr><td>Mức tự động</td><td>Mức 0 → Mức 1</td><td>Mức 1 → Mức 2</td><td>Mức 2 → Mức 3</td></tr>
+    <tr><td>Chỉ số</td><td>AI tự xử lý ≥ 50%; sửa &lt; 15%; 0 lỗi nghiêm trọng trên ≥ 500 tin</td><td>Tự xử lý ≥ 70%; còn/hết chỗ đúng ≥ 98% trên ≥ 500 tin; khiếu nại &lt; 1%</td><td>Tin ngoài giờ thành giữ chỗ ≥ 30%; giữ chỗ sai = 0 trên ≥ 3.000 tin</td></tr>
+    <tr><td>Kinh tế</td><td>Mức 0 lỗ 16%, Mức 1 biên 54%: chỉ thử 1 nhà xe</td><td>Mức 2 biên 74%: đủ lãi để ký thêm nhà xe</td><td>Mức 3 biên 81%: chỉ làm nếu mang thêm khách</td></tr>
+    <tr><td>Dừng</td><td>NẾU ngày 90 sửa &gt; 25% hoặc ≥ 1 lỗi nghiêm trọng THÌ lùi Mức 0; tự xử lý &lt; 30% THÌ đổi hướng</td><td>Khiếu nại &gt; 2% hoặc ≥ 1 lỗi nghiêm trọng → lùi Mức 1</td><td>Nền tảng lớn làm miễn phí → bỏ, chuyển sang Mua</td></tr>
+    <tr><td>Mốc</td><td>Ngày giao: ngày 75 (27/02/2027)</td><td>Ngày ra quyết định: ngày 150 (13/05/2027)</td><td>Không hứa ngày, chỉ có điều kiện</td></tr>
+  </table>
+</section>
+
+</body>
+</html>

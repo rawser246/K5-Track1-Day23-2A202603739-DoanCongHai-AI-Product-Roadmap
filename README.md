@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đoàn Công Hải
+- Mã học viên: 2A202603739
+- Lớp: H201
+- Nhóm: làm một mình
+- Thành viên nhóm: Đoàn Công Hải
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý AI đọc tin nhắn đặt vé tiếng Việt của khách, trích xuất tuyến, ngày, giờ, số vé và trả lời hoặc hỏi lại phần còn thiếu, cho nhà xe khách vừa và nhỏ (tiếp nối bài ngày 21).
 
 | Nhiệm vụ | File |
 |---|---|
